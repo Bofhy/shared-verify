@@ -1,0 +1,40 @@
+# 环境配置（敏感信息）
+.env
+.env.local
+.env.*.local
+
+# Composer
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+/runtime/log/
+/runtime/cache/
+/runtime/session/
+
+# 微信支付证书（敏感文件）
+/certs/*.pem
+/certs/*.key
+
+# 临时文件
+/tmp/
+*.tmp
+*.temp
+
+# 代码库记忆（可选）
+/.codebase-memory/
+
+# 备份文件
+*.bak
+*.backup
