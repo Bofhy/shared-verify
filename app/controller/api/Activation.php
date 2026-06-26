@@ -8,7 +8,7 @@ use app\common\Result;
 use app\common\ErrorCode;
 use app\common\Helper;
 use app\model\User as UserModel;
-use app\model\Activation;
+use app\model\Activation as ActivationModel;
 use app\model\Software as SoftwareModel;
 use app\service\ActivationService;
 use think\facade\Log;
@@ -47,7 +47,7 @@ class Activation extends BaseController
                 ]);
             }
 
-            $activation = Activation::where('user_id', $user->id)
+            $activation = ActivationModel::where('user_id', $user->id)
                 ->where('software_id', $software->id)
                 ->where('machine_code', $machineCode)
                 ->where('status', 1)
@@ -100,7 +100,7 @@ class Activation extends BaseController
                 return Result::error(ErrorCode::NOT_FOUND, '软件不存在或已禁用');
             }
 
-            $activation = Activation::where('software_id', $software->id)
+            $activation = ActivationModel::where('software_id', $software->id)
                 ->where('machine_code', $machineCode)
                 ->where('status', 1)
                 ->where('expire_at', '>', date('Y-m-d H:i:s'))

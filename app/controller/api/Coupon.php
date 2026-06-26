@@ -38,7 +38,7 @@ class Coupon extends BaseController
      * POST /api/coupon/validate
      * 参数: software_id, code, duration_type, machine_code
      */
-    public function validate()
+    public function validateCoupon()
     {
         try {
             $userId       = $this->request->userId;

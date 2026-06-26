@@ -8,7 +8,7 @@ use app\common\BaseController;
 use app\common\Result;
 use app\common\ErrorCode;
 use app\common\Helper;
-use app\model\TrialCode;
+use app\model\TrialCode as TrialCodeModel;
 use app\model\TrialCodeUsage;
 use app\model\Software;
 use app\model\User;
@@ -32,7 +32,7 @@ class TrialCode extends BaseController
             $limit = 100;
         }
 
-        $query = TrialCode::where('is_deleted', 0);
+        $query = TrialCodeModel::where('is_deleted', 0);
 
         if (!empty($softwareId)) {
             $query->where('software_id', $softwareId);
@@ -114,7 +114,7 @@ class TrialCode extends BaseController
         Db::startTrans();
         try {
             $generatedCodes = [];
-            $existingCodes  = TrialCode::column('code');
+            $existingCodes  = TrialCodeModel::column('code');
             $now            = date('Y-m-d H:i:s');
             $insertData     = [];
 
@@ -151,7 +151,7 @@ class TrialCode extends BaseController
             }
 
             // 批量插入
-            TrialCode::insertAll($insertData);
+            TrialCodeModel::insertAll($insertData);
 
             Db::commit();
 
@@ -172,7 +172,7 @@ class TrialCode extends BaseController
      */
     public function detail($id)
     {
-        $trialCode = TrialCode::where('id', $id)->where('is_deleted', 0)->find();
+        $trialCode = TrialCodeModel::where('id', $id)->where('is_deleted', 0)->find();
         if (!$trialCode) {
             return Result::error(ErrorCode::NOT_FOUND, '试用码不存在');
         }
@@ -216,7 +216,7 @@ class TrialCode extends BaseController
      */
     public function toggle($id)
     {
-        $trialCode = TrialCode::where('id', $id)->where('is_deleted', 0)->find();
+        $trialCode = TrialCodeModel::where('id', $id)->where('is_deleted', 0)->find();
         if (!$trialCode) {
             return Result::error(ErrorCode::NOT_FOUND, '试用码不存在');
         }

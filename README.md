@@ -1,14 +1,3 @@
----
-AIGC:
-  ContentProducer: '001191110102MAD55U9H0F10002'
-  ContentPropagator: '001191110102MAD55U9H0F10002'
-  Label: '1'
-  ProduceID: '51a24f4e-e800-4c79-8d5c-52229fa905e9'
-  PropagateID: '51a24f4e-e800-4c79-8d5c-52229fa905e9'
-  ReservedCode1: 'cdbf427e-1220-4fc3-8fc5-82d99a0ccdef'
-  ReservedCode2: 'cdbf427e-1220-4fc3-8fc5-82d99a0ccdef'
----
-
 # 共享软件验证后台系统
 
 ## 项目概述
@@ -270,5 +259,3 @@ location / {
 - firebase/php-jwt v6.x 使用指南
 
 ---
-
-> AI生成

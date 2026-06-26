@@ -44,7 +44,7 @@ Route::group(function () {
     Route::get('api/order/:order_no', 'api.Order/detail');
 
     // 使用优惠券
-    Route::post('api/coupon/validate', 'api.Coupon/validate');
+    Route::post('api/coupon/validate', 'api.Coupon/validateCoupon');
 
     // 释放优惠券（订单取消时）
     Route::post('api/coupon/release', 'api.Coupon/release');
