@@ -11,56 +11,56 @@
 <link rel="stylesheet" href="https://unpkg.com/element-plus/dist/index.css">
 <style>
 /* ============================================
-   设计系统 - Design System Tokens
+   设计系统 - Google Design System Tokens
    ============================================ */
 :root {
-  --color-primary: #4F46E5;
-  --color-primary-light: #818CF8;
-  --color-primary-lighter: #C7D2FE;
-  --color-primary-dark: #4338CA;
-  --color-primary-darker: #3730A3;
-  --color-primary-bg: #EEF2FF;
-  --color-success: #10B981;
-  --color-success-light: #6EE7B7;
-  --color-success-bg: #ECFDF5;
-  --color-warning: #F59E0B;
-  --color-warning-light: #FCD34D;
-  --color-warning-bg: #FFFBEB;
-  --color-danger: #EF4444;
-  --color-danger-light: #FCA5A5;
-  --color-danger-bg: #FEF2F2;
-  --color-info: #3B82F6;
-  --color-info-light: #93C5FD;
-  --color-info-bg: #EFF6FF;
-  --color-gray-50: #F9FAFB;
-  --color-gray-100: #F3F4F6;
-  --color-gray-200: #E5E7EB;
-  --color-gray-300: #D1D5DB;
-  --color-gray-400: #9CA3AF;
-  --color-gray-500: #6B7280;
-  --color-gray-600: #4B5563;
-  --color-gray-700: #374151;
-  --color-gray-800: #1F2937;
-  --color-gray-900: #111827;
-  --text-primary: var(--color-gray-900);
-  --text-regular: var(--color-gray-700);
-  --text-secondary: var(--color-gray-500);
-  --text-placeholder: var(--color-gray-400);
-  --text-disabled: var(--color-gray-300);
-  --bg-page: var(--color-gray-50);
-  --bg-card: #FFFFFF;
-  --bg-hover: var(--color-gray-100);
-  --bg-active: var(--color-gray-200);
-  --border-light: var(--color-gray-200);
-  --border-base: var(--color-gray-300);
-  --border-dark: var(--color-gray-400);
-  --gradient-primary: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
-  --gradient-hero: linear-gradient(135deg, #4F46E5 0%, #6366F1 50%, #8B5CF6 100%);
-  --gradient-success: linear-gradient(135deg, #10B981 0%, #34D399 100%);
-  --gradient-warm: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
-  --gradient-danger: linear-gradient(135deg, #EF4444 0%, #F87171 100%);
-  --gradient-sidebar: linear-gradient(180deg, #1E1B4B 0%, #312E81 100%);
-  --gradient-login: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%);
+  --color-primary: #4285f4;
+  --color-primary-light: #669df6;
+  --color-primary-lighter: #a8c7fa;
+  --color-primary-dark: #1a73e8;
+  --color-primary-darker: #0043ad;
+  --color-primary-bg: #dbeafe;
+  --color-success: #34a853;
+  --color-success-light: #5bb974;
+  --color-success-bg: #e6f4ea;
+  --color-warning: #fbbc05;
+  --color-warning-light: #fdd663;
+  --color-warning-bg: #fef7e0;
+  --color-danger: #ea4335;
+  --color-danger-light: #f28b82;
+  --color-danger-bg: #fce8e6;
+  --color-info: #4285f4;
+  --color-info-light: #a8c7fa;
+  --color-info-bg: #dbeafe;
+  --color-gray-50: #f9f9fa;
+  --color-gray-100: #eff1f4;
+  --color-gray-200: #e2e3e4;
+  --color-gray-300: #d2d4d9;
+  --color-gray-400: #bdc1c6;
+  --color-gray-500: #9aa0a6;
+  --color-gray-600: #7f8d9f;
+  --color-gray-700: #333942;
+  --color-gray-800: #202124;
+  --color-gray-900: #0e1115;
+  --text-primary: #0e1115;
+  --text-regular: #333942;
+  --text-secondary: #7f8d9f;
+  --text-placeholder: #bdc1c6;
+  --text-disabled: #d2d4d9;
+  --bg-page: #f9f9fa;
+  --bg-card: #ffffff;
+  --bg-hover: #eff1f4;
+  --bg-active: #e2e3e4;
+  --border-light: #ebebeb;
+  --border-base: #d2d4d9;
+  --border-dark: #bdc1c6;
+  --gradient-primary: linear-gradient(135deg, #4285f4 0%, #1a73e8 100%);
+  --gradient-hero: linear-gradient(135deg, #4285f4 0%, #669df6 50%, #1a73e8 100%);
+  --gradient-success: linear-gradient(135deg, #34a853 0%, #5bb974 100%);
+  --gradient-warm: linear-gradient(135deg, #fbbc05 0%, #fdd663 100%);
+  --gradient-danger: linear-gradient(135deg, #ea4335 0%, #f28b82 100%);
+  --gradient-sidebar: none;
+  --gradient-login: linear-gradient(135deg, #4285f4 0%, #1a73e8 50%, #0043ad 100%);
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -82,7 +82,7 @@
   --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
   --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
   --shadow-card: 0 1px 3px 0 rgba(0,0,0,0.05), 0 1px 2px -1px rgba(0,0,0,0.05);
-  --shadow-card-hover: 0 10px 30px -5px rgba(79,70,229,0.12);
+  --shadow-card-hover: 0 8px 24px -4px rgba(66,133,244,0.12);
   --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
   --font-family-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
   --font-size-xs: 12px;
@@ -163,7 +163,7 @@ html, body, #app {
   left: -10%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(129,140,248,0.2) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(102,157,246,0.25) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -175,7 +175,7 @@ html, body, #app {
   right: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, rgba(99,102,241,0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(66,133,244,0.18) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -216,19 +216,19 @@ html, body, #app {
 /* ========== 侧边栏 ========== */
 .sidebar {
   width: var(--sidebar-width);
-  background: var(--gradient-sidebar);
-  color: #fff;
+  background: #f0f6ff;
+  color: #0e1115;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
   overflow-y: auto;
-  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  border-right: 1px solid #e7eaef;
 }
 
 .sidebar-logo {
   padding: var(--space-5) var(--space-6);
   text-align: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid #e7eaef;
   min-height: 64px;
   display: flex;
   align-items: center;
@@ -239,13 +239,13 @@ html, body, #app {
 .sidebar-logo h3 {
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-semibold);
-  color: #fff;
+  color: #0e1115;
   margin: 0;
 }
 
 .sidebar-logo .logo-icon {
   font-size: 28px;
-  color: var(--color-primary-light);
+  color: #4285f4;
 }
 
 .sidebar-menu {
@@ -261,7 +261,7 @@ html, body, #app {
   border-radius: var(--radius-md);
   cursor: pointer;
   transition: all var(--transition-base);
-  color: rgba(255, 255, 255, 0.65);
+  color: #333942;
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-medium);
   gap: var(--space-3);
@@ -269,14 +269,14 @@ html, body, #app {
 }
 
 .menu-item:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
+  background: #dbeafe;
+  color: #0e1115;
 }
 
 .menu-item.active {
-  background: rgba(79, 70, 229, 0.35);
-  color: #fff;
-  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+  background: #dbeafe;
+  color: #003e8f;
+  font-weight: var(--font-weight-semibold);
 }
 
 .menu-item .el-icon {
@@ -586,13 +586,13 @@ html, body, #app {
 <div class="main-wrap">
 <div class="header">
 <div class="header-left">
-<span style="font-size:15px;color:#303133;font-weight:600">{{pageTitle}}</span>
+<span style="font-size:15px;color:#0e1115;font-weight:600">{{pageTitle}}</span>
 </div>
 <div class="header-right">
 <el-dropdown @command="handleUserCmd">
 <span style="cursor:pointer;display:flex;align-items:center;gap:6px">
-<el-avatar :size="30" style="background:#409eff">A</el-avatar>
-<span style="font-size:14px;color:#606266">Admin</span>
+<el-avatar :size="30" style="background:#4285f4">A</el-avatar>
+<span style="font-size:14px;color:#333942">Admin</span>
 <el-icon><ArrowDown /></el-icon>
 </span>
 <template #dropdown>
@@ -634,9 +634,9 @@ html, body, #app {
 <!-- Software Management -->
 <template v-if="currentPage==='software'">
 <div class="stat-row">
-<div class="stat-item"><div class="label">软件总数</div><div class="value" style="color:#409eff">{{swStats.total}}</div></div>
-<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#67c23a">{{swStats.enabled}}</div></div>
-<div class="stat-item"><div class="label">总激活数</div><div class="value" style="color:#e6a23c">{{swStats.activations}}</div></div>
+<div class="stat-item"><div class="label">软件总数</div><div class="value" style="color:#4285f4">{{swStats.total}}</div></div>
+<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#34a853">{{swStats.enabled}}</div></div>
+<div class="stat-item"><div class="label">总激活数</div><div class="value" style="color:#fbbc05">{{swStats.activations}}</div></div>
 </div>
 <div class="page-card">
 <div class="card-header">
@@ -703,10 +703,10 @@ html, body, #app {
 <!-- Coupon Management -->
 <template v-if="currentPage==='coupon'">
 <div class="stat-row">
-<div class="stat-item"><div class="label">优惠码总数</div><div class="value" style="color:#409eff">{{couponStats.total}}</div></div>
-<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#67c23a">{{couponStats.enabled}}</div></div>
-<div class="stat-item"><div class="label">总使用量</div><div class="value" style="color:#e6a23c">{{couponStats.used}}</div></div>
-<div class="stat-item"><div class="label">总优惠金额</div><div class="value" style="color:#f56c6c">¥{{couponStats.totalDiscount.toFixed(2)}}</div></div>
+<div class="stat-item"><div class="label">优惠码总数</div><div class="value" style="color:#4285f4">{{couponStats.total}}</div></div>
+<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#34a853">{{couponStats.enabled}}</div></div>
+<div class="stat-item"><div class="label">总使用量</div><div class="value" style="color:#fbbc05">{{couponStats.used}}</div></div>
+<div class="stat-item"><div class="label">总优惠金额</div><div class="value" style="color:#ea4335">¥{{couponStats.totalDiscount.toFixed(2)}}</div></div>
 </div>
 <div class="page-card">
 <div class="card-header">
@@ -746,7 +746,7 @@ html, body, #app {
 </el-table-column>
 <el-table-column label="库存" width="160">
 <template #default="{row}">
-<el-progress :percentage="row.total_stock?Math.round((row.total_stock-row.used_stock)/row.total_stock*100):0" :color="row.total_stock-row.used_stock<=5?'#f56c6c':row.total_stock-row.used_stock<=20?'#e6a23c':'#67c23a'" :stroke-width="14" :text-inside="true" :format="()=>(row.total_stock-row.used_stock)+'/'+row.total_stock"></el-progress>
+<el-progress :percentage="row.total_stock?Math.round((row.total_stock-row.used_stock)/row.total_stock*100):0" :color="row.total_stock-row.used_stock<=5?'#ea4335':row.total_stock-row.used_stock<=20?'#fbbc05':'#34a853'" :stroke-width="14" :text-inside="true" :format="()=>(row.total_stock-row.used_stock)+'/'+row.total_stock"></el-progress>
 </template>
 </el-table-column>
 <el-table-column prop="expires_at" label="有效期" width="170"></el-table-column>
@@ -778,11 +778,11 @@ html, body, #app {
 </el-form-item>
 <el-form-item v-if="couponGenDialog.form.type===1" label="折扣百分比">
 <el-input-number v-model="couponGenDialog.form.discount_value" :min="1" :max="99" controls-position="right"></el-input-number>
-<span style="margin-left:8px;color:#909399">%OFF (如: 20表示8折)</span>
+<span style="margin-left:8px;color:#7f8d9f">%OFF (如: 20表示8折)</span>
 </el-form-item>
 <el-form-item v-if="couponGenDialog.form.type===2" label="直降金额">
 <el-input-number v-model="couponGenDialog.form.discount_value" :min="0.01" :precision="2" controls-position="right"></el-input-number>
-<span style="margin-left:8px;color:#909399">元</span>
+<span style="margin-left:8px;color:#7f8d9f">元</span>
 </el-form-item>
 <el-form-item label="数量"><el-input-number v-model="couponGenDialog.form.count" :min="1" :max="100"></el-input-number></el-form-item>
 <el-form-item label="有效期">
@@ -803,7 +803,7 @@ html, body, #app {
 <template #default="{row}">¥{{row.original_price.toFixed(2)}}</template>
 </el-table-column>
 <el-table-column label="优惠" width="90" align="right">
-<template #default="{row}"><span style="color:#f56c6c">-¥{{row.discount_amount.toFixed(2)}}</span></template>
+<template #default="{row}"><span style="color:#ea4335">-¥{{row.discount_amount.toFixed(2)}}</span></template>
 </el-table-column>
 <el-table-column label="实付" width="90" align="right">
 <template #default="{row}">¥{{row.actual_price.toFixed(2)}}</template>
@@ -818,10 +818,10 @@ html, body, #app {
 <!-- Trial Code Management -->
 <template v-if="currentPage==='trial'">
 <div class="stat-row">
-<div class="stat-item"><div class="label">试用码总数</div><div class="value" style="color:#409eff">{{trialStats.total}}</div></div>
-<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#67c23a">{{trialStats.enabled}}</div></div>
-<div class="stat-item"><div class="label">总使用量</div><div class="value" style="color:#e6a23c">{{trialStats.used}}</div></div>
-<div class="stat-item"><div class="label">转化为付费</div><div class="value" style="color:#f56c6c">{{trialStats.converted}}</div></div>
+<div class="stat-item"><div class="label">试用码总数</div><div class="value" style="color:#4285f4">{{trialStats.total}}</div></div>
+<div class="stat-item"><div class="label">已启用</div><div class="value" style="color:#34a853">{{trialStats.enabled}}</div></div>
+<div class="stat-item"><div class="label">总使用量</div><div class="value" style="color:#fbbc05">{{trialStats.used}}</div></div>
+<div class="stat-item"><div class="label">转化为付费</div><div class="value" style="color:#ea4335">{{trialStats.converted}}</div></div>
 </div>
 <div class="page-card">
 <div class="card-header">
@@ -851,7 +851,7 @@ html, body, #app {
 </el-table-column>
 <el-table-column label="库存" width="160">
 <template #default="{row}">
-<el-progress :percentage="row.total_stock?Math.round((row.total_stock-row.used_stock)/row.total_stock*100):0" :color="row.total_stock-row.used_stock<=5?'#f56c6c':row.total_stock-row.used_stock<=20?'#e6a23c':'#67c23a'" :stroke-width="14" :text-inside="true" :format="()=>(row.total_stock-row.used_stock)+'/'+row.total_stock"></el-progress>
+<el-progress :percentage="row.total_stock?Math.round((row.total_stock-row.used_stock)/row.total_stock*100):0" :color="row.total_stock-row.used_stock<=5?'#ea4335':row.total_stock-row.used_stock<=20?'#fbbc05':'#34a853'" :stroke-width="14" :text-inside="true" :format="()=>(row.total_stock-row.used_stock)+'/'+row.total_stock"></el-progress>
 </template>
 </el-table-column>
 <el-table-column prop="expires_at" label="有效期" width="170"></el-table-column>
@@ -892,7 +892,7 @@ html, body, #app {
 </el-dialog>
 
 <el-dialog v-model="trialResultDialog.visible" title="生成结果" width="500px" destroy-on-close>
-<p style="margin-bottom:12px;color:#67c23a;font-weight:600">成功生成 {{trialResultDialog.codes.length}} 个试用码</p>
+<p style="margin-bottom:12px;color:#34a853;font-weight:600">成功生成 {{trialResultDialog.codes.length}} 个试用码</p>
 <div class="gen-result-codes">
 <el-tag v-for="c in trialResultDialog.codes" :key="c" class="code-tag" effect="plain" type="success" @click="copyText(c)">{{c}}</el-tag>
 </div>
@@ -945,10 +945,10 @@ html, body, #app {
 <template #default="{row}">¥{{row.original_price.toFixed(2)}}</template>
 </el-table-column>
 <el-table-column prop="coupon_code" label="优惠码" width="90">
-<template #default="{row}"><span v-if="row.coupon_code" class="code-gold" style="font-size:12px">{{row.coupon_code}}</span><span v-else style="color:#c0c4cc">-</span></template>
+<template #default="{row}"><span v-if="row.coupon_code" class="code-gold" style="font-size:12px">{{row.coupon_code}}</span><span v-else style="color:#bdc1c6">-</span></template>
 </el-table-column>
 <el-table-column label="优惠金额" width="90" align="right">
-<template #default="{row}"><span v-if="row.discount_amount" style="color:#f56c6c">-¥{{row.discount_amount.toFixed(2)}}</span><span v-else style="color:#c0c4cc">-</span></template>
+<template #default="{row}"><span v-if="row.discount_amount" style="color:#ea4335">-¥{{row.discount_amount.toFixed(2)}}</span><span v-else style="color:#bdc1c6">-</span></template>
 </el-table-column>
 <el-table-column label="实付金额" width="100" align="right">
 <template #default="{row}"><strong>¥{{row.amount.toFixed(2)}}</strong></template>
@@ -1027,17 +1027,17 @@ html, body, #app {
 <div class="page-card">
 <div class="card-header"><h3>系统设置</h3></div>
 <el-form :model="settingsForm" label-width="160px" style="max-width:600px">
-<h4 style="margin-bottom:16px;color:#409eff">微信支付配置</h4>
+<h4 style="margin-bottom:16px;color:#4285f4">微信支付配置</h4>
 <el-form-item label="商户号"><el-input v-model="settingsForm.wechat_mch_id" placeholder="mch_id"></el-input></el-form-item>
 <el-form-item label="AppID"><el-input v-model="settingsForm.wechat_appid" placeholder="appid"></el-input></el-form-item>
 <el-form-item label="API密钥"><el-input v-model="settingsForm.wechat_api_key" show-password placeholder="api_key"></el-input></el-form-item>
 <el-form-item label="回调地址"><el-input v-model="settingsForm.wechat_notify_url" placeholder="https://..."></el-input></el-form-item>
 <el-divider></el-divider>
-<h4 style="margin-bottom:16px;color:#409eff">系统参数</h4>
+<h4 style="margin-bottom:16px;color:#4285f4">系统参数</h4>
 <el-form-item label="默认最大机器数"><el-input-number v-model="settingsForm.default_max_machines" :min="1" :max="10"></el-input-number></el-form-item>
 <el-form-item label="订单超时(分钟)"><el-input-number v-model="settingsForm.order_expire_minutes" :min="1" :max="60"></el-input-number></el-form-item>
 <el-divider></el-divider>
-<h4 style="margin-bottom:16px;color:#409eff">站点信息</h4>
+<h4 style="margin-bottom:16px;color:#4285f4">站点信息</h4>
 <el-form-item label="站点名称"><el-input v-model="settingsForm.site_name"></el-input></el-form-item>
 <el-form-item label="站点Logo"><el-input v-model="settingsForm.site_logo" placeholder="Logo URL"></el-input></el-form-item>
 <el-form-item label="联系方式"><el-input v-model="settingsForm.contact_info" type="textarea" :rows="2"></el-input></el-form-item>
@@ -1211,6 +1211,7 @@ function toggleSw(row){row.enabled=!row.enabled;ElMessage.success(row.enabled?'�
 function openSwPricing(row){
 pricingDialog.software_id=row.software_id;
 pricingDialog.prices=[
+{label:'日卡',key:'day',price:3,original_price:3,enabled:true},
 {label:'周卡',key:'week',price:9.9,original_price:9.9,enabled:true},
 {label:'月卡',key:'month',price:29.9,original_price:29.9,enabled:true},
 {label:'季卡',key:'quarter',price:79.9,original_price:89.7,enabled:true},
@@ -1266,7 +1267,7 @@ ${row.machine_code_rule}
 最大绑定机器数: ${row.max_machines}
 
 【6. 时长类型】
-week(周卡) | month(月卡) | quarter(季卡) | half_year(半年卡) | year(年卡) | lifetime(终身卡)
+day(日卡) | week(周卡) | month(月卡) | quarter(季卡) | half_year(半年卡) | year(年卡) | lifetime(终身卡)
 
 【7. 错误码】
 0 - 成功

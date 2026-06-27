@@ -241,7 +241,7 @@ class Software extends BaseController
             return Result::error(ErrorCode::PARAM_INVALID, 'pricing参数格式错误');
         }
 
-        $validDurationTypes = ['month', 'quarter', 'half_year', 'year', 'lifetime'];
+        $validDurationTypes = ['day', 'week', 'month', 'quarter', 'half_year', 'year', 'lifetime'];
 
         Db::startTrans();
         try {
@@ -324,6 +324,8 @@ class Software extends BaseController
             ->select();
 
         $durationMap = [
+            'day'        => '日',
+            'week'       => '周',
             'month'      => '月',
             'quarter'    => '季',
             'half_year'  => '半年',
